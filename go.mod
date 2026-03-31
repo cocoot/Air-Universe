@@ -8,7 +8,7 @@ require (
 	github.com/shirou/gopsutil v3.21.2+incompatible
 	github.com/sirupsen/logrus v1.7.0
 	github.com/xtls/xray-core v1.4.2
-	google.golang.org/grpc v1.36.1
+	google.golang.org/grpc v1.56.3
 )
 
 require (
